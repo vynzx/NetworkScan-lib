@@ -26,7 +26,7 @@
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/vynzx/NetworkScan-lib.gitYOUR_REPOSITORY_URL
 cd NetworkScanLib
 ```
 
