@@ -81,4 +81,4 @@ The actual duration depends on your network, device response times and configura
 - Devices blocking ICMP requests may not appear in the scan.
 - The ARP table only displays entries already known to your computer.
 - The scanner is designed for IPv4 local networks.
-# NetworkScan-lib
+
